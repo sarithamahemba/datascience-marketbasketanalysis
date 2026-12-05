@@ -1,0 +1,95 @@
+{
+  "dataset": {
+    "customers": 2000,
+    "orders": 32132,
+    "prior_orders": 30132,
+    "train_orders": 1247,
+    "prior_line_items": 306195,
+    "train_line_items": 12935,
+    "products": 500,
+    "departments": 21,
+    "mean_basket_size": 5.02,
+    "median_basket_size": 4.0,
+    "max_basket_size": 33,
+    "sample_size_mb": 9.27,
+    "source": "Instacart Market Basket Analysis (Kaggle), customer sample",
+    "products_in_sample": 20425,
+    "top_n_items_analysed": 500
+  },
+  "mining": {
+    "min_support": 0.005,
+    "max_len": 3,
+    "min_confidence": 0.2,
+    "apriori_sec": 27.3464,
+    "fpgrowth_sec": 0.9266,
+    "apriori_peak_mb": 4132.8,
+    "fpgrowth_peak_mb": 22.08,
+    "itemsets": 444,
+    "identical_itemsets": true,
+    "rules_time_sec": 0.0241,
+    "rules_time_fp_sec": 0.0098,
+    "apriori_rules": 60,
+    "fpgrowth_rules": 60,
+    "speedup_fp_vs_apriori": 29.51
+  },
+  "models": [
+    {
+      "model": "Random",
+      "precision_at_5": 0.0064,
+      "recall_at_5": 0.0031,
+      "hit_rate_at_5": 0.0311,
+      "inference_sec_total": 0.022,
+      "mining_sec_apriori": NaN
+    },
+    {
+      "model": "Popularity",
+      "precision_at_5": 0.0524,
+      "recall_at_5": 0.0237,
+      "hit_rate_at_5": 0.2243,
+      "inference_sec_total": 0.02,
+      "mining_sec_apriori": NaN
+    },
+    {
+      "model": "Item-pair lift",
+      "precision_at_5": 0.0177,
+      "recall_at_5": 0.0083,
+      "hit_rate_at_5": 0.0801,
+      "inference_sec_total": 0.026,
+      "mining_sec_apriori": NaN
+    },
+    {
+      "model": "Item-kNN (cosine)",
+      "precision_at_5": 0.0601,
+      "recall_at_5": 0.0252,
+      "hit_rate_at_5": 0.2356,
+      "inference_sec_total": 0.027,
+      "mining_sec_apriori": NaN
+    },
+    {
+      "model": "Segment popularity (KMeans)",
+      "precision_at_5": 0.0541,
+      "recall_at_5": 0.024,
+      "hit_rate_at_5": 0.2337,
+      "inference_sec_total": 0.021,
+      "mining_sec_apriori": NaN
+    },
+    {
+      "model": "Apriori rules",
+      "precision_at_5": 0.0535,
+      "recall_at_5": 0.0243,
+      "hit_rate_at_5": 0.229,
+      "inference_sec_total": 0.031,
+      "mining_sec_apriori": 27.3464
+    },
+    {
+      "model": "FP-Growth rules",
+      "precision_at_5": 0.0535,
+      "recall_at_5": 0.0243,
+      "hit_rate_at_5": 0.229,
+      "inference_sec_total": 0.027,
+      "mining_sec_apriori": 0.9266
+    }
+  ],
+  "silhouette": 0.22591234824073828,
+  "ari": null
+}

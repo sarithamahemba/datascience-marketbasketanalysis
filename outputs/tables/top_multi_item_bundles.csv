@@ -1,0 +1,4 @@
+antecedent,consequent,support,confidence,lift
+"Organic Hass Avocado, Organic Strawberries",Bag of Organic Bananas,0.0066832804712279115,0.3915929203539823,2.9454549567324246
+"Bag of Organic Bananas, Organic Strawberries",Organic Hass Avocado,0.0066832804712279115,0.30412371134020616,3.694684573914688
+"Bag of Organic Bananas, Organic Hass Avocado",Organic Strawberries,0.0066832804712279115,0.29304635761589404,3.0210353192290142

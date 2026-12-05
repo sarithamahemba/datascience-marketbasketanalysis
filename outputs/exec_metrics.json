@@ -1,0 +1,27 @@
+{
+  "eval_users": 1061,
+  "rule_count": 60,
+  "rule_fired_customers": 588,
+  "rule_coverage": 0.5541941564561734,
+  "hit_rate_rules_all": 0.2290292177191329,
+  "hit_rate_popularity_all": 0.22431668237511782,
+  "hit_rate_rules_when_fired": 0.2687074829931973,
+  "hit_rate_popularity_when_fired": 0.2602040816326531,
+  "hit_rate_rules_when_not_fired": 0.17970401691331925,
+  "hit_rate_popularity_when_not_fired": 0.17970401691331925,
+  "speedup_fp_vs_apriori": 29.512626807684004,
+  "memory_ratio_apriori_vs_fp": 187.17391304347828,
+  "best_model": "Item-kNN (cosine)",
+  "best_hit_rate": 0.2356,
+  "ci95": {
+    "Random": 0.010445231069091322,
+    "Popularity": 0.02509920189064976,
+    "Item-pair lift": 0.016333713998705788,
+    "Item-kNN (cosine)": 0.02553561733926295,
+    "Segment popularity (KMeans)": 0.025464030651448477,
+    "Apriori rules": 0.025283856080952873,
+    "FP-Growth rules": 0.025283856080952873
+  },
+  "hit_rate_gap_rules_vs_popularity_pts": 0.4712535344015084,
+  "ci95_gap_note": "Difference between two hit rates on the same customers is within the 95% CI of each."
+}

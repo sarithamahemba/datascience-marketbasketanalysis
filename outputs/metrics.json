@@ -1,0 +1,419 @@
+{
+  "run_date": "2026-12-05",
+  "dataset": {
+    "customers": 2000,
+    "orders": 32132,
+    "prior_orders": 30132,
+    "train_orders": 1247,
+    "prior_line_items": 306195,
+    "train_line_items": 12935,
+    "products": 500,
+    "departments": 21,
+    "mean_basket_size": 5.02,
+    "median_basket_size": 4.0,
+    "max_basket_size": 33,
+    "sample_size_mb": 9.27,
+    "source": "Instacart Market Basket Analysis (Kaggle), customer sample",
+    "products_in_sample": 20425,
+    "top_n_items_analysed": 500
+  },
+  "mining": {
+    "min_support": 0.005,
+    "max_len": 3,
+    "min_confidence": 0.2,
+    "apriori_sec": 27.3464,
+    "fpgrowth_sec": 0.9266,
+    "apriori_peak_mb": 4132.8,
+    "fpgrowth_peak_mb": 22.08,
+    "itemsets": 444,
+    "identical_itemsets": true,
+    "rules_time_sec": 0.0241,
+    "rules_time_fp_sec": 0.0098,
+    "apriori_rules": 60,
+    "fpgrowth_rules": 60,
+    "speedup_fp_vs_apriori": 29.51
+  },
+  "scale": [
+    {
+      "min_support": 0.02,
+      "apriori_sec": 0.6883,
+      "fpgrowth_sec": 0.4492,
+      "itemsets": 55
+    },
+    {
+      "min_support": 0.01,
+      "apriori_sec": 2.7992,
+      "fpgrowth_sec": 0.6493,
+      "itemsets": 138
+    },
+    {
+      "min_support": 0.005,
+      "apriori_sec": 19.245,
+      "fpgrowth_sec": 0.7203,
+      "itemsets": 444
+    },
+    {
+      "min_support": 0.0025,
+      "apriori_sec": 83.5779,
+      "fpgrowth_sec": 0.9437,
+      "itemsets": 1066
+    }
+  ],
+  "models": [
+    {
+      "model": "Random",
+      "precision_at_5": 0.0064,
+      "recall_at_5": 0.0031,
+      "hit_rate_at_5": 0.0311,
+      "inference_sec_total": 0.022,
+      "mining_sec_apriori": NaN
+    },
+    {
+      "model": "Popularity",
+      "precision_at_5": 0.0524,
+      "recall_at_5": 0.0237,
+      "hit_rate_at_5": 0.2243,
+      "inference_sec_total": 0.02,
+      "mining_sec_apriori": NaN
+    },
+    {
+      "model": "Item-pair lift",
+      "precision_at_5": 0.0177,
+      "recall_at_5": 0.0083,
+      "hit_rate_at_5": 0.0801,
+      "inference_sec_total": 0.026,
+      "mining_sec_apriori": NaN
+    },
+    {
+      "model": "Item-kNN (cosine)",
+      "precision_at_5": 0.0601,
+      "recall_at_5": 0.0252,
+      "hit_rate_at_5": 0.2356,
+      "inference_sec_total": 0.027,
+      "mining_sec_apriori": NaN
+    },
+    {
+      "model": "Segment popularity (KMeans)",
+      "precision_at_5": 0.0541,
+      "recall_at_5": 0.024,
+      "hit_rate_at_5": 0.2337,
+      "inference_sec_total": 0.021,
+      "mining_sec_apriori": NaN
+    },
+    {
+      "model": "Apriori rules",
+      "precision_at_5": 0.0535,
+      "recall_at_5": 0.0243,
+      "hit_rate_at_5": 0.229,
+      "inference_sec_total": 0.031,
+      "mining_sec_apriori": 27.3464
+    },
+    {
+      "model": "FP-Growth rules",
+      "precision_at_5": 0.0535,
+      "recall_at_5": 0.0243,
+      "hit_rate_at_5": 0.229,
+      "inference_sec_total": 0.027,
+      "mining_sec_apriori": 0.9266
+    }
+  ],
+  "eval_users": 1061,
+  "clustering": {
+    "k": 4,
+    "silhouette": 0.2259,
+    "ari_vs_known_segments": null,
+    "table": [
+      {
+        "cluster": 0,
+        "customers": 166,
+        "top_departments": "beverages, produce, dairy eggs"
+      },
+      {
+        "cluster": 1,
+        "customers": 1219,
+        "top_departments": "produce, dairy eggs, beverages"
+      },
+      {
+        "cluster": 2,
+        "customers": 23,
+        "top_departments": "produce, dairy eggs, household"
+      },
+      {
+        "cluster": 3,
+        "customers": 554,
+        "top_departments": "dairy eggs, produce, snacks"
+      }
+    ]
+  },
+  "upsell": [
+    {
+      "antecedent": "Organic Fuji Apple",
+      "consequent": "Banana",
+      "support": 0.016,
+      "confidence": 0.469,
+      "lift": 2.8821
+    },
+    {
+      "antecedent": "Honeycrisp Apple",
+      "consequent": "Banana",
+      "support": 0.0095,
+      "confidence": 0.3767,
+      "lift": 2.3146
+    },
+    {
+      "antecedent": "Broccoli Crown",
+      "consequent": "Banana",
+      "support": 0.0056,
+      "confidence": 0.3577,
+      "lift": 2.1978
+    },
+    {
+      "antecedent": "Organic Cucumber",
+      "consequent": "Bag of Organic Bananas",
+      "support": 0.0103,
+      "confidence": 0.3514,
+      "lift": 2.6428
+    },
+    {
+      "antecedent": "Organic Avocado",
+      "consequent": "Banana",
+      "support": 0.02,
+      "confidence": 0.3378,
+      "lift": 2.0757
+    },
+    {
+      "antecedent": "Jalapeno Peppers",
+      "consequent": "Limes",
+      "support": 0.0059,
+      "confidence": 0.3355,
+      "lift": 6.1273
+    },
+    {
+      "antecedent": "Blueberries",
+      "consequent": "Banana",
+      "support": 0.008,
+      "confidence": 0.3231,
+      "lift": 1.9855
+    },
+    {
+      "antecedent": "Organic D'Anjou Pears",
+      "consequent": "Bag of Organic Bananas",
+      "support": 0.0059,
+      "confidence": 0.3189,
+      "lift": 2.3989
+    },
+    {
+      "antecedent": "Seedless Red Grapes",
+      "consequent": "Banana",
+      "support": 0.0105,
+      "confidence": 0.3117,
+      "lift": 1.9151
+    },
+    {
+      "antecedent": "Cucumber Kirby",
+      "consequent": "Banana",
+      "support": 0.0104,
+      "confidence": 0.3016,
+      "lift": 1.8535
+    }
+  ],
+  "multi_bundles": [
+    {
+      "antecedent": "Organic Hass Avocado, Organic Strawberries",
+      "consequent": "Bag of Organic Bananas",
+      "support": 0.0067,
+      "confidence": 0.3916,
+      "lift": 2.9455
+    },
+    {
+      "antecedent": "Bag of Organic Bananas, Organic Strawberries",
+      "consequent": "Organic Hass Avocado",
+      "support": 0.0067,
+      "confidence": 0.3041,
+      "lift": 3.6947
+    },
+    {
+      "antecedent": "Bag of Organic Bananas, Organic Hass Avocado",
+      "consequent": "Organic Strawberries",
+      "support": 0.0067,
+      "confidence": 0.293,
+      "lift": 3.021
+    }
+  ],
+  "top_lift": [
+    {
+      "antecedent": "Organic Ginger Root",
+      "consequent": "Organic Garlic",
+      "support": 0.0052,
+      "confidence": 0.2574,
+      "lift": 6.2031
+    },
+    {
+      "antecedent": "Jalapeno Peppers",
+      "consequent": "Limes",
+      "support": 0.0059,
+      "confidence": 0.3355,
+      "lift": 6.1273
+    },
+    {
+      "antecedent": "Organic Italian Parsley Bunch",
+      "consequent": "Organic Garlic",
+      "support": 0.0056,
+      "confidence": 0.2415,
+      "lift": 5.8195
+    },
+    {
+      "antecedent": "Organic Cilantro",
+      "consequent": "Limes",
+      "support": 0.0069,
+      "confidence": 0.2595,
+      "lift": 4.7401
+    },
+    {
+      "antecedent": "Bag of Organic Bananas, Organic Strawberries",
+      "consequent": "Organic Hass Avocado",
+      "support": 0.0067,
+      "confidence": 0.3041,
+      "lift": 3.6947
+    },
+    {
+      "antecedent": "Uncured Genoa Salami",
+      "consequent": "Organic Hass Avocado",
+      "support": 0.0054,
+      "confidence": 0.278,
+      "lift": 3.3772
+    },
+    {
+      "antecedent": "Organic Cucumber",
+      "consequent": "Organic Hass Avocado",
+      "support": 0.008,
+      "confidence": 0.2716,
+      "lift": 3.299
+    },
+    {
+      "antecedent": "Organic Red Bell Pepper",
+      "consequent": "Organic Hass Avocado",
+      "support": 0.0057,
+      "confidence": 0.2585,
+      "lift": 3.1405
+    },
+    {
+      "antecedent": "Bag of Organic Bananas, Organic Hass Avocado",
+      "consequent": "Organic Strawberries",
+      "support": 0.0067,
+      "confidence": 0.293,
+      "lift": 3.021
+    },
+    {
+      "antecedent": "Organic Hass Avocado, Organic Strawberries",
+      "consequent": "Bag of Organic Bananas",
+      "support": 0.0067,
+      "confidence": 0.3916,
+      "lift": 2.9455
+    }
+  ],
+  "frequent_itemsets": [
+    {
+      "itemset": "Bag of Organic Bananas, Organic Hass Avocado",
+      "support": 0.0228
+    },
+    {
+      "itemset": "Bag of Organic Bananas, Organic Strawberries",
+      "support": 0.022
+    },
+    {
+      "itemset": "Banana, Organic Avocado",
+      "support": 0.02
+    },
+    {
+      "itemset": "Bag of Organic Bananas, Organic Baby Spinach",
+      "support": 0.0191
+    },
+    {
+      "itemset": "Banana, Organic Strawberries",
+      "support": 0.0174
+    },
+    {
+      "itemset": "Organic Hass Avocado, Organic Strawberries",
+      "support": 0.0171
+    },
+    {
+      "itemset": "Banana, Organic Fuji Apple",
+      "support": 0.016
+    },
+    {
+      "itemset": "Banana, Large Lemon",
+      "support": 0.0152
+    },
+    {
+      "itemset": "Banana, Organic Baby Spinach",
+      "support": 0.0147
+    },
+    {
+      "itemset": "Organic Baby Spinach, Organic Strawberries",
+      "support": 0.0143
+    }
+  ],
+  "top_items": [
+    {
+      "item": "Banana",
+      "support": 0.1627
+    },
+    {
+      "item": "Bag of Organic Bananas",
+      "support": 0.1329
+    },
+    {
+      "item": "Organic Strawberries",
+      "support": 0.097
+    },
+    {
+      "item": "Organic Baby Spinach",
+      "support": 0.0856
+    },
+    {
+      "item": "Organic Hass Avocado",
+      "support": 0.0823
+    },
+    {
+      "item": "Organic Avocado",
+      "support": 0.0591
+    },
+    {
+      "item": "Limes",
+      "support": 0.0548
+    },
+    {
+      "item": "Large Lemon",
+      "support": 0.0546
+    },
+    {
+      "item": "Organic Whole Milk",
+      "support": 0.046
+    },
+    {
+      "item": "Strawberries",
+      "support": 0.0456
+    },
+    {
+      "item": "Organic Raspberries",
+      "support": 0.0441
+    },
+    {
+      "item": "Organic Yellow Onion",
+      "support": 0.0426
+    },
+    {
+      "item": "Organic Garlic",
+      "support": 0.0415
+    },
+    {
+      "item": "Apple Honeycrisp Organic",
+      "support": 0.0387
+    },
+    {
+      "item": "Organic Zucchini",
+      "support": 0.0373
+    }
+  ]
+}
